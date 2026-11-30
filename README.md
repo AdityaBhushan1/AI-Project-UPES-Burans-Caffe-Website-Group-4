@@ -5,7 +5,7 @@
 | Name | Batch | SAP ID |
 |---|---|---|
 | Bhavya Mangal | B26 | 590035003 |
-| Ujjawal Madaan | B26 | 590034110 |
+| Ujjawal Madaan | B25 | 590034110 |
 | Aditya Bhushan | B26 | 590042215 |
 | Gurusewak Sing | B25 | 590037263 |
 | Anviti Tripathi | B26 | 590036807 |
