@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" role="img" aria-label="Buransh juice">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c0f0c"/><stop offset="1" stop-color="#1c0f0b"/></linearGradient>
+<radialGradient id="gl" cx=".5" cy=".34" r=".62"><stop offset="0" stop-color="#FECE79" stop-opacity=".14"/><stop offset="1" stop-color="#FECE79" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="400" height="500" fill="url(#bg)"/>
+<rect width="400" height="500" fill="url(#gl)"/>
+<g opacity=".08" fill="#f3e7d2"><circle cx="50" cy="58" r="3"/><circle cx="350" cy="86" r="3"/><circle cx="62" cy="440" r="3"/><circle cx="338" cy="412" r="3"/></g>
+<ellipse cx="200" cy="408" rx="88" ry="24" fill="#210100" opacity=".45"/>
+<path d="M146 142 L158 394 H242 L254 142 Z" fill="#f3e7d2" opacity=".12"/>
+<defs><linearGradient id="tg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c2563f"/><stop offset="1" stop-color="#7a0a06"/></linearGradient></defs>
+<path d="M152 182 L163 390 H237 L248 182 Z" fill="url(#tg)"/>
+<path d="M146 142 L158 394 H242 L254 142 Z" fill="none" stroke="#f3e7d2" stroke-width="4" opacity=".55"/>
+<path d="M159 164 L169 378" stroke="#ffffff" stroke-width="7" opacity=".3" stroke-linecap="round"/>
+<ellipse cx="200" cy="182" rx="48" ry="12" fill="#d96a52"/>
+       <g fill="#c2563f"><ellipse cx="300" cy="344" rx="22" ry="12" transform="rotate(-22 300 344)"/><ellipse cx="316" cy="362" rx="20" ry="11" transform="rotate(16 316 362)"/><circle cx="308" cy="354" r="6" fill="#FECE79"/></g>
+</svg>

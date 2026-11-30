@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" role="img" aria-label="Atta biscuit">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e2314"/><stop offset="1" stop-color="#1c0f0b"/></linearGradient>
+<radialGradient id="gl" cx=".5" cy=".34" r=".62"><stop offset="0" stop-color="#FECE79" stop-opacity=".14"/><stop offset="1" stop-color="#FECE79" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="400" height="500" fill="url(#bg)"/>
+<rect width="400" height="500" fill="url(#gl)"/>
+<g opacity=".08" fill="#f3e7d2"><circle cx="50" cy="58" r="3"/><circle cx="350" cy="86" r="3"/><circle cx="62" cy="440" r="3"/><circle cx="338" cy="412" r="3"/></g>
+<ellipse cx="200" cy="408" rx="104" ry="24" fill="#210100" opacity=".45"/>
+<g>
+<circle cx="152" cy="300" r="62" fill="#9c6f36"/><circle cx="152" cy="292" r="62" fill="#c89a52"/>
+<circle cx="152" cy="292" r="48" fill="none" stroke="#a87c3e" stroke-width="3" opacity=".8"/>
+<g fill="#9c6f36" opacity=".8"><circle cx="152" cy="266" r="4"/><circle cx="176" cy="292" r="4"/><circle cx="152" cy="318" r="4"/><circle cx="128" cy="292" r="4"/></g>
+</g>
+<g>
+<circle cx="252" cy="326" r="52" fill="#9c6f36"/><circle cx="252" cy="320" r="52" fill="#d3a55c"/>
+<circle cx="252" cy="320" r="40" fill="none" stroke="#a87c3e" stroke-width="3" opacity=".8"/>
+</g>
+</svg>

@@ -1,0 +1,260 @@
+/* ============================================================
+   CSS-DRAWN ART — Burans Cafe
+   Everything outside the menu board is drawn, not photographed.
+   Palette: bistre ground, garnet/indian-red blooms, goldfinch light,
+   deodar green, beige mist.
+   ============================================================ */
+
+/* ---- ESTATES panel + room tiles share these ---- */
+
+/* Himalayan ridge line, layered */
+.g-ridge {
+  background: linear-gradient(180deg, #3a1c14 0 30%, #2a130d 30%),
+    radial-gradient(70% 50% at 74% 8%, rgba(254, 206, 121, 0.4), transparent 60%);
+}
+.g-ridge::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(160deg, transparent 46%, rgba(140, 9, 2, 0.55) 46% 60%, transparent 60%),
+    linear-gradient(200deg, transparent 54%, rgba(177, 74, 54, 0.5) 54% 68%, transparent 68%),
+    linear-gradient(180deg, transparent 66%, rgba(61, 38, 21, 0.9) 66%);
+  clip-path: polygon(0 100%, 0 62%, 14% 44%, 30% 58%, 46% 30%, 62% 52%, 80% 28%, 100% 50%, 100% 100%);
+}
+.g-ridge::after {
+  content: '';
+  position: absolute;
+  inset-block-start: 12%;
+  inset-inline-end: 18%;
+  width: 12%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, #ffe6ad, rgba(255, 230, 173, 0));
+}
+
+/* dairy — misted meadow */
+.g-dairy {
+  background: linear-gradient(180deg, #2e1b12 0 40%, #3f4a2a 40% 64%, #26160f 64%);
+}
+.g-dairy::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(100deg, rgba(156, 179, 119, 0.16) 0 2px, transparent 2px 20px);
+}
+.g-dairy::after {
+  content: '';
+  position: absolute;
+  inset-block-start: 30%;
+  inset-inline: 0;
+  height: 40%;
+  background: radial-gradient(60% 60% at 30% 50%, rgba(243, 231, 210, 0.35), transparent 70%),
+    radial-gradient(50% 50% at 72% 60%, rgba(243, 231, 210, 0.25), transparent 70%);
+}
+
+/* bazaar — sacks of grain and walnut */
+.g-bazaar {
+  background: radial-gradient(70% 60% at 50% 30%, #3a2416, #1c100b);
+}
+.g-bazaar::before {
+  content: '';
+  position: absolute;
+  inset-block-end: 22%;
+  inset-inline: 16%;
+  height: 34%;
+  background: radial-gradient(circle at 22% 100%, #8a5a30 0 18%, transparent 19%),
+    radial-gradient(circle at 52% 100%, #a06b38 0 20%, transparent 21%),
+    radial-gradient(circle at 82% 100%, #7d5028 0 17%, transparent 18%);
+}
+.g-bazaar::after {
+  content: '';
+  position: absolute;
+  inset-block-end: 30%;
+  inset-inline: 20%;
+  height: 14%;
+  background-image: radial-gradient(circle, #6b4526 0 4px, transparent 5px);
+  background-size: 15px 15px;
+  opacity: 0.6;
+}
+
+/* tea garden */
+.g-tea {
+  background: linear-gradient(180deg, #2a1c12 0 22%, #33421f 22%, #1f2a12 100%);
+}
+.g-tea::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(112deg, rgba(93, 122, 69, 0.55) 0 10px, rgba(45, 66, 30, 0.55) 10px 22px);
+  -webkit-mask-image: linear-gradient(180deg, transparent 22%, #000 30%);
+  mask-image: linear-gradient(180deg, transparent 22%, #000 30%);
+}
+
+/* saffron */
+.g-saffron {
+  background: radial-gradient(65% 60% at 50% 42%, #3b2a2e, #1a0f0c);
+}
+.g-saffron::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(10px at 26% 34%, #7a1f6a, transparent 70%),
+    radial-gradient(11px at 58% 26%, #8a2a72, transparent 70%),
+    radial-gradient(10px at 74% 52%, #6e1a5e, transparent 70%),
+    radial-gradient(11px at 38% 62%, #822668, transparent 70%),
+    radial-gradient(10px at 66% 74%, #701c5f, transparent 70%);
+}
+.g-saffron::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(2px 9px at 26% 34%, #E6A341, transparent),
+    radial-gradient(2px 9px at 58% 26%, #B14A36, transparent),
+    radial-gradient(2px 9px at 74% 52%, #E6A341, transparent),
+    radial-gradient(2px 9px at 38% 62%, #B14A36, transparent),
+    radial-gradient(2px 9px at 66% 74%, #E6A341, transparent);
+}
+
+/* ---- ROOM tiles ---- */
+
+/* the Doon valley, seen from a table */
+.g-valley {
+  background: linear-gradient(180deg, #52301a 0 30%, #b1683a 30% 40%, #7d4526 40% 50%, #2a1810 50%),
+    var(--ink);
+}
+.g-valley::before {
+  content: '';
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline: 0;
+  height: 30%;
+  background: radial-gradient(80% 120% at 70% 100%, rgba(254, 206, 121, 0.55), transparent 60%);
+}
+.g-valley::after {
+  content: '';
+  position: absolute;
+  inset-block-end: 0;
+  inset-inline: 0;
+  height: 52%;
+  background: repeating-linear-gradient(92deg, rgba(20, 12, 8, 0.5) 0 2px, transparent 2px 30px),
+    linear-gradient(180deg, rgba(243, 231, 210, 0.12), transparent);
+  clip-path: polygon(0 40%, 20% 30%, 42% 42%, 60% 26%, 80% 40%, 100% 30%, 100% 100%, 0 100%);
+}
+
+/* chai glass in fog */
+.g-glass {
+  background: radial-gradient(60% 60% at 50% 46%, #33241a, #17100c);
+}
+.g-glass::before {
+  content: '';
+  position: absolute;
+  inset-block: 24% 14%;
+  inset-inline: 40%;
+  border-radius: 3px 3px 8px 8px;
+  background: linear-gradient(180deg, rgba(243, 231, 210, 0.16) 0 20%, #b8793f 20%, #6b4526 100%);
+  border: 1px solid rgba(243, 231, 210, 0.3);
+}
+.g-glass::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent, rgba(243, 231, 210, 0.14) 60%, transparent);
+  opacity: 0.7;
+}
+
+/* buransh bloom close-up */
+.g-bloom {
+  background: radial-gradient(70% 70% at 46% 40%, #3a1512, #180b09);
+}
+.g-bloom::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(20px 12px at 30% 34%, #b14a36, transparent 72%),
+    radial-gradient(20px 12px at 58% 26%, #c2563f, transparent 72%),
+    radial-gradient(22px 13px at 72% 50%, #8c0902, transparent 72%),
+    radial-gradient(20px 12px at 40% 62%, #b14a36, transparent 72%),
+    radial-gradient(18px 11px at 64% 72%, #8c0902, transparent 72%),
+    radial-gradient(19px 12px at 22% 68%, #c2563f, transparent 72%);
+}
+.g-bloom::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(4px at 30% 34%, #FECE79, transparent),
+    radial-gradient(4px at 58% 26%, #FECE79, transparent),
+    radial-gradient(4px at 72% 50%, #FECE79, transparent),
+    radial-gradient(4px at 40% 62%, #FECE79, transparent),
+    radial-gradient(4px at 64% 72%, #FECE79, transparent);
+}
+
+/* deodar */
+.g-deodar {
+  background: linear-gradient(180deg, #2b1c13, #150c09);
+}
+.g-deodar::before {
+  content: '';
+  position: absolute;
+  inset-block: 12% 20%;
+  inset-inline-start: 50%;
+  width: 46%;
+  transform: translateX(-50%);
+  background: linear-gradient(180deg, #3f5a2c, #2a3d1d);
+  clip-path: polygon(50% 0, 74% 30%, 60% 30%, 84% 60%, 66% 60%, 92% 100%, 8% 100%, 34% 60%, 16% 60%, 40% 30%, 26% 30%);
+}
+.g-deodar::after {
+  content: '';
+  position: absolute;
+  inset-block-end: 12%;
+  inset-inline-start: 50%;
+  width: 5%;
+  height: 12%;
+  transform: translateX(-50%);
+  background: #4c3325;
+}
+
+/* walnut brownie */
+.g-brownie {
+  background: radial-gradient(60% 60% at 50% 44%, #2f1a11, #160b08);
+}
+.g-brownie::before {
+  content: '';
+  position: absolute;
+  inset: 28% 20%;
+  border-radius: 6px;
+  background: linear-gradient(180deg, #4a2a19 0 22%, #2b160d 22%);
+}
+.g-brownie::after {
+  content: '';
+  position: absolute;
+  inset: 22% 30%;
+  background-image: radial-gradient(circle at 30% 40%, #7d6449 0 8px, transparent 9px),
+    radial-gradient(circle at 70% 60%, #7d6449 0 7px, transparent 8px);
+}
+
+/* the room, with the fast clock */
+.g-room {
+  background: radial-gradient(70% 60% at 26% 16%, rgba(254, 206, 121, 0.3), transparent 62%),
+    linear-gradient(160deg, #34241a, #170d0a);
+}
+.g-room::before {
+  content: '';
+  position: absolute;
+  inset-block-start: 18%;
+  inset-inline-end: 16%;
+  width: 15%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 3px solid rgba(243, 231, 210, 0.45);
+  background: rgba(28, 15, 11, 0.6);
+  box-shadow: inset 0 0 0 3px rgba(230, 163, 65, 0.28);
+}
+.g-room::after {
+  content: '';
+  position: absolute;
+  inset-block-end: 22%;
+  inset-inline: 12%;
+  height: 10%;
+  border-radius: 4px;
+  background: linear-gradient(120deg, #cfc4b2, #8e8377 60%, #c6bbaa);
+}

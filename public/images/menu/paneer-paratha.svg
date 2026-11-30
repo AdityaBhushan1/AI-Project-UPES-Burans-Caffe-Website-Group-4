@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" role="img" aria-label="Paneer paratha">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d2215"/><stop offset="1" stop-color="#1c0f0b"/></linearGradient>
+<radialGradient id="gl" cx=".5" cy=".34" r=".62"><stop offset="0" stop-color="#FECE79" stop-opacity=".14"/><stop offset="1" stop-color="#FECE79" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="400" height="500" fill="url(#bg)"/>
+<rect width="400" height="500" fill="url(#gl)"/>
+<g opacity=".08" fill="#f3e7d2"><circle cx="50" cy="58" r="3"/><circle cx="350" cy="86" r="3"/><circle cx="62" cy="440" r="3"/><circle cx="338" cy="412" r="3"/></g>
+<ellipse cx="200" cy="408" rx="130" ry="24" fill="#210100" opacity=".45"/>
+<ellipse cx="200" cy="336" rx="148" ry="54" fill="#8f969d"/>
+<ellipse cx="200" cy="328" rx="148" ry="54" fill="#cdd2d6"/>
+<ellipse cx="200" cy="328" rx="120" ry="42" fill="#e6eaed"/><ellipse cx="196" cy="308" rx="100" ry="36" fill="#3d2615" opacity=".6"/>
+<ellipse cx="196" cy="302" rx="100" ry="36" fill="#e0b062"/>
+<g fill="#f5ead7" opacity=".85"><ellipse cx="156" cy="298" rx="16" ry="5"/><ellipse cx="218" cy="305" rx="20" ry="6"/><ellipse cx="191" cy="293" rx="14.000000000000002" ry="4"/></g><g fill="#9cb377"><ellipse cx="176" cy="292" rx="12" ry="5"/><ellipse cx="224" cy="308" rx="12" ry="5"/></g>
+</svg>

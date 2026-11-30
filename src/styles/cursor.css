@@ -1,0 +1,55 @@
+.cur,
+.cur-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.cur {
+  width: 6px;
+  height: 6px;
+  margin: -3px 0 0 -3px;
+  border-radius: 50%;
+  background: var(--marigold);
+}
+.cur-ring {
+  width: 38px;
+  height: 38px;
+  margin: -19px 0 0 -19px;
+  border-radius: 50%;
+  border: 1px solid var(--glass-line-2);
+  background: var(--glass);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+  display: grid;
+  place-items: center;
+  transition: opacity 0.3s, width 0.45s var(--ease), height 0.45s var(--ease),
+    margin 0.45s var(--ease), border-color 0.3s, background 0.3s;
+}
+html.hascursor .cur,
+html.hascursor .cur-ring {
+  opacity: 1;
+}
+.cur-ring span {
+  font-family: var(--ff-mono);
+  font-size: 0.56rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink);
+  opacity: 0;
+  transition: opacity 0.25s;
+  white-space: nowrap;
+}
+.cur-ring.big {
+  width: 78px;
+  height: 78px;
+  margin: -39px 0 0 -39px;
+  background: var(--marigold);
+  border-color: var(--marigold);
+}
+.cur-ring.big span {
+  opacity: 1;
+}

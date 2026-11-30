@@ -1,0 +1,21 @@
+{
+  "name": "kaapi-kadai",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Kaapi Kadai — an Indian filter-coffee house in Mylapore, Chennai.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "images": "node scripts/make-images.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^8.4.0"
+  }
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" role="img" aria-label="Cold coffee">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#241611"/><stop offset="1" stop-color="#1c0f0b"/></linearGradient>
+<radialGradient id="gl" cx=".5" cy=".34" r=".62"><stop offset="0" stop-color="#FECE79" stop-opacity=".14"/><stop offset="1" stop-color="#FECE79" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="400" height="500" fill="url(#bg)"/>
+<rect width="400" height="500" fill="url(#gl)"/>
+<g opacity=".08" fill="#f3e7d2"><circle cx="50" cy="58" r="3"/><circle cx="350" cy="86" r="3"/><circle cx="62" cy="440" r="3"/><circle cx="338" cy="412" r="3"/></g>
+<ellipse cx="200" cy="408" rx="88" ry="24" fill="#210100" opacity=".45"/>
+<path d="M146 142 L158 394 H242 L254 142 Z" fill="#f3e7d2" opacity=".12"/>
+<defs><linearGradient id="tg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9a06a"/><stop offset="1" stop-color="#4a2a15"/></linearGradient></defs>
+<path d="M152 182 L163 390 H237 L248 182 Z" fill="url(#tg)"/>
+<path d="M146 142 L158 394 H242 L254 142 Z" fill="none" stroke="#f3e7d2" stroke-width="4" opacity=".55"/>
+<path d="M159 164 L169 378" stroke="#ffffff" stroke-width="7" opacity=".3" stroke-linecap="round"/>
+<ellipse cx="200" cy="182" rx="48" ry="14" fill="#e3caa4"/>
+       <ellipse cx="200" cy="176" rx="40" ry="11" fill="#f0dfc0"/>
+       <rect x="238" y="120" width="7" height="90" rx="3.5" fill="#B14A36" transform="rotate(12 238 120)"/>
+</svg>

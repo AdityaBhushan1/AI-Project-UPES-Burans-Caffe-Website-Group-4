@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" role="img" aria-label="Bun omelette">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#33240f"/><stop offset="1" stop-color="#1c0f0b"/></linearGradient>
+<radialGradient id="gl" cx=".5" cy=".34" r=".62"><stop offset="0" stop-color="#FECE79" stop-opacity=".14"/><stop offset="1" stop-color="#FECE79" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="400" height="500" fill="url(#bg)"/>
+<rect width="400" height="500" fill="url(#gl)"/>
+<g opacity=".08" fill="#f3e7d2"><circle cx="50" cy="58" r="3"/><circle cx="350" cy="86" r="3"/><circle cx="62" cy="440" r="3"/><circle cx="338" cy="412" r="3"/></g>
+<ellipse cx="200" cy="408" rx="130" ry="24" fill="#210100" opacity=".45"/>
+<ellipse cx="200" cy="336" rx="148" ry="54" fill="#8f969d"/>
+<ellipse cx="200" cy="328" rx="148" ry="54" fill="#cdd2d6"/>
+<ellipse cx="200" cy="328" rx="120" ry="42" fill="#e6eaed"/><ellipse cx="182" cy="300" rx="86" ry="40" fill="#e8c063"/>
+     <ellipse cx="182" cy="294" rx="86" ry="40" fill="#FECE79"/>
+     <g fill="#E6A341" opacity=".75"><ellipse cx="156" cy="288" rx="18" ry="9"/><ellipse cx="210" cy="300" rx="16" ry="8"/></g>
+     <g fill="#5d7a45"><ellipse cx="188" cy="280" rx="10" ry="4"/></g>
+     <path d="M258 320 q0 -54 46 -54 q46 0 46 54 Z" fill="#a9703a"/>
+     <path d="M258 320 q0 -48 46 -48 q46 0 46 48 Z" fill="#c98f4e"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" role="img" aria-label="Apple crumble">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#332310"/><stop offset="1" stop-color="#1c0f0b"/></linearGradient>
+<radialGradient id="gl" cx=".5" cy=".34" r=".62"><stop offset="0" stop-color="#FECE79" stop-opacity=".14"/><stop offset="1" stop-color="#FECE79" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="400" height="500" fill="url(#bg)"/>
+<rect width="400" height="500" fill="url(#gl)"/>
+<g opacity=".08" fill="#f3e7d2"><circle cx="50" cy="58" r="3"/><circle cx="350" cy="86" r="3"/><circle cx="62" cy="440" r="3"/><circle cx="338" cy="412" r="3"/></g>
+<g opacity="0.26" stroke="#f3e7d2" stroke-width="5" fill="none" stroke-linecap="round">
+<path d="M174 208 c-10 -20 10 -30 0 -50 c-8 -16 4 -24 0 -36"/>
+<path d="M200 198 c-10 -22 10 -32 0 -54 c-8 -18 4 -26 0 -38"/>
+<path d="M226 208 c-10 -20 10 -30 0 -50 c-8 -16 4 -24 0 -36"/></g>
+<ellipse cx="200" cy="408" rx="100" ry="24" fill="#210100" opacity=".45"/>
+<path d="M118 260 L134 372 q2 16 20 16 H246 q18 0 20 -16 L282 260 Z" fill="#8c5a2e"/>
+<path d="M118 260 L134 372 q2 16 20 16 H190 V260 Z" fill="#a06b38" opacity=".7"/>
+<ellipse cx="200" cy="260" rx="82" ry="22" fill="#c98a3e"/>
+<g fill="#FECE79"><circle cx="168" cy="256" r="10"/><circle cx="196" cy="250" r="12"/><circle cx="226" cy="258" r="10"/><circle cx="184" cy="266" r="8"/><circle cx="214" cy="266" r="9"/></g>
+<g fill="#E6A341" opacity=".85"><circle cx="152" cy="262" r="7"/><circle cx="244" cy="262" r="7"/></g>
+</svg>

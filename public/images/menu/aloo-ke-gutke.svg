@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" role="img" aria-label="Aloo ke gutke">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#31210f"/><stop offset="1" stop-color="#1c0f0b"/></linearGradient>
+<radialGradient id="gl" cx=".5" cy=".34" r=".62"><stop offset="0" stop-color="#FECE79" stop-opacity=".14"/><stop offset="1" stop-color="#FECE79" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="400" height="500" fill="url(#bg)"/>
+<rect width="400" height="500" fill="url(#gl)"/>
+<g opacity=".08" fill="#f3e7d2"><circle cx="50" cy="58" r="3"/><circle cx="350" cy="86" r="3"/><circle cx="62" cy="440" r="3"/><circle cx="338" cy="412" r="3"/></g>
+<ellipse cx="200" cy="408" rx="130" ry="24" fill="#210100" opacity=".45"/>
+<ellipse cx="200" cy="336" rx="148" ry="54" fill="#8f969d"/>
+<ellipse cx="200" cy="328" rx="148" ry="54" fill="#cdd2d6"/>
+<ellipse cx="200" cy="328" rx="120" ry="42" fill="#e6eaed"/><g>
+      <circle cx="168" cy="300" r="30" fill="#c98a2e"/><circle cx="168" cy="294" r="30" fill="#E6A341"/>
+      <circle cx="226" cy="312" r="26" fill="#c98a2e"/><circle cx="226" cy="307" r="26" fill="#e8ae52"/>
+      <circle cx="196" cy="270" r="24" fill="#c98a2e"/><circle cx="196" cy="265" r="24" fill="#f0bc63"/>
+     </g>
+     <g fill="#8C0902"><path d="M150 330 q16 -8 30 2 q-16 8 -30 -2Z"/><path d="M226 264 q16 -8 30 2 q-16 8 -30 -2Z"/></g>
+     <g fill="#5d7a45"><ellipse cx="244" cy="274" rx="12" ry="5" transform="rotate(-24 244 274)"/></g>
+</svg>

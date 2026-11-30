@@ -1,0 +1,327 @@
+/* ============================================================
+   BASE + shared atoms
+   ============================================================ */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--ink);
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+html::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+html.locked {
+  overflow: hidden;
+}
+html.hascursor,
+html.hascursor a,
+html.hascursor button,
+html.hascursor summary {
+  cursor: none;
+}
+
+body {
+  margin: 0;
+  background: rgb(var(--tint));
+  color: var(--cream);
+  font-family: var(--ff-body);
+  font-size: var(--t-sm);
+  font-weight: 300;
+  line-height: 1.68;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  transition: background 0.8s linear;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+p {
+  margin: 0;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+::selection {
+  background: var(--marigold);
+  color: #1b1310;
+}
+:focus-visible {
+  outline: 2px solid var(--marigold);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--ff-display);
+  font-weight: 400;
+  line-height: 1.02;
+  letter-spacing: 0.002em;
+  text-wrap: balance;
+  margin: 0;
+}
+
+/* ---------- atoms ---------- */
+.wrap {
+  width: 100%;
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: var(--gut);
+}
+
+.eyebrow {
+  font-family: var(--ff-mono);
+  font-size: var(--t-mono);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--oat-faint);
+}
+.eyebrow b {
+  color: var(--marigold);
+  font-weight: 400;
+}
+
+.mono {
+  font-family: var(--ff-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.hand {
+  font-family: var(--ff-hand);
+  color: var(--accent);
+  font-size: 1.15em;
+}
+
+.sign {
+  font-family: var(--ff-body);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.deva {
+  font-family: var(--ff-deva);
+}
+
+/* chapter divider */
+.chap {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-block-end: clamp(16px, 2.4vh, 26px);
+  font-family: var(--ff-mono);
+  font-size: var(--t-mono);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--oat-faint);
+}
+.chap b {
+  color: var(--marigold);
+  font-weight: 400;
+}
+.chap i {
+  flex: 1 1 auto;
+  height: 1px;
+  background: var(--line);
+  max-width: 170px;
+}
+
+.sec-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: clamp(14px, 2vw, 28px) clamp(18px, 3vw, 48px);
+  padding-block-end: clamp(28px, 4vw, 52px);
+}
+.sec-head h2 {
+  font-size: var(--t-lg);
+  flex: 1 1 12ch;
+}
+.sec-note {
+  color: var(--oat-dim);
+  font-size: var(--t-xs);
+  max-width: 36ch;
+  line-height: 1.7;
+}
+
+/* per-line masked reveal */
+.ln {
+  display: block;
+  overflow: hidden;
+  padding-block-end: 0.08em;
+}
+.ln > span {
+  display: block;
+  transform: translateY(105%);
+}
+.shown .ln > span {
+  animation: rise 0.95s var(--ease) forwards;
+}
+.ln:nth-child(1) > span {
+  animation-delay: 0.04s;
+}
+.ln:nth-child(2) > span {
+  animation-delay: 0.13s;
+}
+.ln:nth-child(3) > span {
+  animation-delay: 0.22s;
+}
+@keyframes rise {
+  to {
+    transform: translateY(0);
+  }
+}
+
+/* stacked-label link */
+.slide {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+  position: relative;
+}
+.slide span {
+  display: block;
+  transition: transform 0.5s var(--ease);
+}
+.slide span:last-child {
+  position: absolute;
+  inset-block-start: 100%;
+  inset-inline-start: 0;
+  color: var(--marigold);
+}
+a:hover .slide span,
+button:hover .slide span {
+  transform: translateY(-100%);
+}
+
+.arrow {
+  display: inline-block;
+  transition: transform 0.5s var(--ease), color 0.5s;
+}
+
+/* buttons */
+.btn {
+  font-family: var(--ff-mono);
+  font-size: var(--t-mono);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  padding: 15px 26px;
+  border-radius: 999px;
+  border: 1px solid var(--glass-line-2);
+  background: var(--glass);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  color: var(--cream);
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transition: color 0.4s, border-color 0.4s, transform 0.5s var(--ease);
+}
+.btn::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--marigold);
+  transform: translateY(101%);
+  transition: transform 0.55s var(--ease);
+}
+.btn:hover {
+  color: #1b1310;
+  border-color: var(--marigold);
+  transform: translateY(-2px);
+}
+.btn:hover::before {
+  transform: translateY(0);
+}
+.btn.solid {
+  background: var(--cream);
+  color: #1b1310;
+  border-color: var(--cream);
+}
+.btn.solid::before {
+  background: var(--marigold);
+}
+.btn i {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: currentColor;
+  flex: none;
+}
+.ch {
+  display: inline-block;
+  transition: transform 0.4s var(--ease);
+}
+.btn:hover .ch {
+  transform: translateY(-3px);
+}
+
+/* grain */
+.grain {
+  position: fixed;
+  inset: -10%;
+  z-index: 9;
+  pointer-events: none;
+  opacity: 0.38;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E");
+}
+
+.skip {
+  position: fixed;
+  inset-block-start: -60px;
+  inset-inline-start: var(--gut);
+  z-index: 80;
+  background: var(--marigold);
+  color: #1b1310;
+  padding: 10px 18px;
+  font-family: var(--ff-mono);
+  font-size: var(--t-mono);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  transition: inset-block-start 0.3s;
+}
+.skip:focus {
+  inset-block-start: 12px;
+}
+
+/* reveals */
+.pre {
+  opacity: 0.001;
+  transform: translateY(26px);
+}
+.in {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.9s var(--ease), transform 1s var(--ease);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+  .ln > span {
+    transform: none;
+  }
+  .pre {
+    opacity: 1;
+    transform: none;
+  }
+}

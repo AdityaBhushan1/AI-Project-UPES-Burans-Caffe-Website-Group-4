@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" role="img" aria-label="Singori">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#24270f"/><stop offset="1" stop-color="#1c0f0b"/></linearGradient>
+<radialGradient id="gl" cx=".5" cy=".34" r=".62"><stop offset="0" stop-color="#FECE79" stop-opacity=".14"/><stop offset="1" stop-color="#FECE79" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="400" height="500" fill="url(#bg)"/>
+<rect width="400" height="500" fill="url(#gl)"/>
+<g opacity=".08" fill="#f3e7d2"><circle cx="50" cy="58" r="3"/><circle cx="350" cy="86" r="3"/><circle cx="62" cy="440" r="3"/><circle cx="338" cy="412" r="3"/></g>
+<ellipse cx="200" cy="408" rx="92" ry="24" fill="#210100" opacity=".45"/>
+<path d="M200 214 L272 356 q-72 34 -144 0 Z" fill="#3f5a2c"/>
+<path d="M200 214 L272 356 q-36 17 -72 17 Z" fill="#5d7a45"/>
+<path d="M200 226 L254 342 q-54 24 -108 0 Z" fill="#7d9a5a" opacity=".45"/>
+<ellipse cx="200" cy="356" rx="72" ry="20" fill="#4a6633"/>
+<ellipse cx="200" cy="350" rx="58" ry="15" fill="#efe2c8"/>
+<g fill="#FECE79"><circle cx="182" cy="348" r="4"/><circle cx="208" cy="345" r="4"/><circle cx="220" cy="352" r="3"/></g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" role="img" aria-label="Pahadi maggi">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#33260f"/><stop offset="1" stop-color="#1c0f0b"/></linearGradient>
+<radialGradient id="gl" cx=".5" cy=".34" r=".62"><stop offset="0" stop-color="#FECE79" stop-opacity=".14"/><stop offset="1" stop-color="#FECE79" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="400" height="500" fill="url(#bg)"/>
+<rect width="400" height="500" fill="url(#gl)"/>
+<g opacity=".08" fill="#f3e7d2"><circle cx="50" cy="58" r="3"/><circle cx="350" cy="86" r="3"/><circle cx="62" cy="440" r="3"/><circle cx="338" cy="412" r="3"/></g>
+<g opacity="0.3" stroke="#f3e7d2" stroke-width="5" fill="none" stroke-linecap="round">
+<path d="M174 200 c-10 -20 10 -30 0 -50 c-8 -16 4 -24 0 -36"/>
+<path d="M200 190 c-10 -22 10 -32 0 -54 c-8 -18 4 -26 0 -38"/>
+<path d="M226 200 c-10 -20 10 -30 0 -50 c-8 -16 4 -24 0 -36"/></g>
+<ellipse cx="200" cy="408" rx="120" ry="24" fill="#210100" opacity=".45"/>
+<ellipse cx="200" cy="348" rx="130" ry="44" fill="#8f969d"/>
+<ellipse cx="200" cy="340" rx="130" ry="44" fill="#cdd2d6"/>
+<ellipse cx="200" cy="336" rx="108" ry="35" fill="#8a5a18"/>
+<g stroke="#E6A341" stroke-width="7" fill="none" stroke-linecap="round" opacity=".95">
+<path d="M120 330 q40 -22 84 -6 q42 16 78 -6"/><path d="M126 344 q44 18 88 0 q40 -16 68 4"/><path d="M134 318 q40 10 78 -6 q36 -14 66 4"/></g>
+<g fill="#5d7a45"><ellipse cx="168" cy="322" rx="11" ry="5"/><ellipse cx="238" cy="340" rx="11" ry="5"/></g>
+<path d="M250 312 q18 -6 30 6 q-18 8 -30 -6Z" fill="#5f8a35"/>
+<rect x="168" y="300" width="30" height="18" rx="3" fill="#FECE79"/>
+</svg>

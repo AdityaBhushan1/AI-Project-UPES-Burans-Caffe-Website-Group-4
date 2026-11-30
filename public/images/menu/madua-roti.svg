@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" role="img" aria-label="Madua roti">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1d12"/><stop offset="1" stop-color="#1c0f0b"/></linearGradient>
+<radialGradient id="gl" cx=".5" cy=".34" r=".62"><stop offset="0" stop-color="#FECE79" stop-opacity=".14"/><stop offset="1" stop-color="#FECE79" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="400" height="500" fill="url(#bg)"/>
+<rect width="400" height="500" fill="url(#gl)"/>
+<g opacity=".08" fill="#f3e7d2"><circle cx="50" cy="58" r="3"/><circle cx="350" cy="86" r="3"/><circle cx="62" cy="440" r="3"/><circle cx="338" cy="412" r="3"/></g>
+<ellipse cx="200" cy="408" rx="130" ry="24" fill="#210100" opacity=".45"/>
+<ellipse cx="200" cy="336" rx="148" ry="54" fill="#8f969d"/>
+<ellipse cx="200" cy="328" rx="148" ry="54" fill="#cdd2d6"/>
+<ellipse cx="200" cy="328" rx="120" ry="42" fill="#e6eaed"/><ellipse cx="190" cy="306" rx="98" ry="35.28" fill="#3d2615" opacity=".6"/>
+<ellipse cx="190" cy="300" rx="98" ry="35.28" fill="#6d5138"/>
+<g fill="#8d6c49" opacity=".85"><ellipse cx="150.8" cy="296" rx="15.68" ry="5"/><ellipse cx="211.56" cy="303" rx="19.6" ry="6"/><ellipse cx="185.1" cy="291" rx="13.72" ry="4"/></g><circle cx="196" cy="292" r="14" fill="#FECE79" opacity=".85"/>
+     <ellipse cx="300" cy="300" rx="34" ry="22" fill="#4a3320"/><ellipse cx="300" cy="294" rx="34" ry="22" fill="#6b4b2c"/>
+</svg>

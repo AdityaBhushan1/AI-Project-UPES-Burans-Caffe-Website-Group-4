@@ -1,0 +1,333 @@
+/* ============================================================
+   HERO
+   ============================================================ */
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding-block: clamp(130px, 19vh, 210px) clamp(36px, 6vh, 70px);
+  isolation: isolate;
+}
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background: radial-gradient(110% 76% at 78% 4%, #422c17 0%, rgba(66, 44, 23, 0) 58%),
+    radial-gradient(70% 55% at 8% 96%, #3a2018 0%, rgba(58, 32, 24, 0) 62%),
+    radial-gradient(60% 50% at 50% 110%, rgba(47, 143, 134, 0.16), transparent 70%),
+    var(--ink);
+}
+.hero-light {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  background: radial-gradient(
+    30vw 30vw at var(--mx, 66%) var(--my, 26%),
+    rgba(226, 161, 58, 0.18),
+    rgba(226, 161, 58, 0) 70%
+  );
+}
+.hero-steam {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0.85;
+}
+/* jaali / shutter slats */
+.hero-bands {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-end: 0;
+  width: 48%;
+  z-index: -2;
+  pointer-events: none;
+  opacity: 0.15;
+  background: repeating-linear-gradient(
+    97deg,
+    rgba(240, 228, 207, 0.5) 0 1px,
+    rgba(240, 228, 207, 0) 1px 54px
+  );
+  -webkit-mask-image: radial-gradient(70% 60% at 80% 20%, #000, transparent 72%);
+  mask-image: radial-gradient(70% 60% at 80% 20%, #000, transparent 72%);
+}
+
+.hero-in {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 320px);
+  gap: clamp(28px, 5vw, 64px);
+  align-items: end;
+}
+@media (max-width: 900px) {
+  .hero-in {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.hero-eyebrow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  padding-block-end: clamp(18px, 3vh, 32px);
+  animation: fade 0.9s var(--ease) 0.02s both;
+}
+.hero-eyebrow i {
+  width: 34px;
+  height: 1px;
+  background: var(--marigold);
+  display: inline-block;
+  transform-origin: left;
+  animation: grow 1s var(--ease) 0.12s both;
+}
+@keyframes grow {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.hero h1 {
+  font-family: var(--ff-display);
+  font-size: var(--t-xl);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 0.95;
+  color: var(--cream);
+}
+.hero h1 em {
+  font-style: normal;
+  color: var(--marigold);
+}
+
+.hero-sub {
+  max-width: 48ch;
+  color: var(--oat-dim);
+  padding-block-start: clamp(18px, 2.6vh, 30px);
+  font-size: clamp(1rem, 1.25vw, 1.15rem);
+  animation: fade 0.9s var(--ease) 0.34s both;
+}
+
+/* word rotator */
+.rot {
+  display: inline-grid;
+  vertical-align: bottom;
+  overflow: hidden;
+  height: 1.55em;
+  text-align: left;
+}
+.rot span {
+  grid-area: 1 / 1;
+  color: var(--marigold);
+  transform: translateY(110%);
+  opacity: 0;
+  transition: transform 0.7s var(--ease), opacity 0.5s;
+}
+.rot span.on {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.hero-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 14px;
+  padding-block-start: clamp(24px, 3.4vh, 40px);
+  animation: fade 0.9s var(--ease) 0.44s both;
+}
+
+/* rig */
+.rig {
+  position: relative;
+  justify-self: end;
+  width: min(320px, 80vw);
+  aspect-ratio: 11 / 13;
+  animation: fade 0.9s var(--ease) 0.3s both;
+}
+.rig svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.rig-spec {
+  position: absolute;
+  inset-block-end: -4px;
+  inset-inline-start: 0;
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+  color: var(--oat-faint);
+}
+@media (max-width: 900px) {
+  .rig {
+    justify-self: start;
+    width: min(250px, 64vw);
+  }
+}
+
+/* the pull: tumbler lifts, arc draws */
+.tumbler {
+  transform-origin: 110px 176px;
+  animation: pullup 5.2s var(--ease-io) infinite;
+}
+@keyframes pullup {
+  0%,
+  12% {
+    transform: translateY(0) rotate(0deg);
+  }
+  38% {
+    transform: translateY(-34px) rotate(-7deg);
+  }
+  62% {
+    transform: translateY(-34px) rotate(-7deg);
+  }
+  88%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+}
+.pull-arc {
+  stroke-dasharray: 120;
+  stroke-dashoffset: 120;
+  animation: pourarc 5.2s var(--ease-io) infinite;
+}
+@keyframes pourarc {
+  0%,
+  30% {
+    stroke-dashoffset: 120;
+    opacity: 0;
+  }
+  42% {
+    opacity: 1;
+  }
+  58% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  70%,
+  100% {
+    stroke-dashoffset: -120;
+    opacity: 0;
+  }
+}
+.st-1,
+.st-2,
+.st-3 {
+  stroke-dasharray: 52;
+  animation: hsteam 2.8s var(--ease-io) infinite;
+}
+.st-2 {
+  animation-delay: -0.9s;
+}
+.st-3 {
+  animation-delay: -1.8s;
+}
+@keyframes hsteam {
+  0% {
+    stroke-dashoffset: 52;
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.9;
+  }
+  100% {
+    stroke-dashoffset: -52;
+    opacity: 0;
+  }
+}
+
+.hero-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px 28px;
+  margin-block-start: clamp(40px, 7vh, 84px);
+  padding-block-start: 20px;
+  border-block-start: 1px solid var(--line);
+  animation: fade 0.9s var(--ease) 0.56s both;
+}
+.hero-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px clamp(18px, 3vw, 40px);
+  font-family: var(--ff-mono);
+  font-size: var(--t-mono);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--oat-faint);
+  font-variant-numeric: tabular-nums;
+}
+.hero-facts b {
+  color: var(--cream);
+  font-weight: 400;
+}
+.scroll-hint {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--ff-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--oat-faint);
+}
+.scroll-pipe {
+  position: relative;
+  width: 1px;
+  height: 38px;
+  background: var(--line-2);
+  overflow: hidden;
+}
+.scroll-pipe::after {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  inset-block-start: -60%;
+  height: 60%;
+  background: linear-gradient(180deg, transparent, var(--marigold));
+  animation: drip 2.4s var(--ease-io) infinite;
+}
+@keyframes drip {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  22% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(270%);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-steam {
+    display: none;
+  }
+  .rot {
+    height: auto;
+  }
+  .rot span {
+    position: static;
+    transform: none;
+    opacity: 1;
+  }
+  .rot span:not(.on) {
+    display: none;
+  }
+}

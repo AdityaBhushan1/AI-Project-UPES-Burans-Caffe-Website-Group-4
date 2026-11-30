@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" role="img" aria-label="Buransh chai">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e1310"/><stop offset="1" stop-color="#1c0f0b"/></linearGradient>
+<radialGradient id="gl" cx=".5" cy=".34" r=".62"><stop offset="0" stop-color="#FECE79" stop-opacity=".14"/><stop offset="1" stop-color="#FECE79" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="400" height="500" fill="url(#bg)"/>
+<rect width="400" height="500" fill="url(#gl)"/>
+<g opacity=".08" fill="#f3e7d2"><circle cx="50" cy="58" r="3"/><circle cx="350" cy="86" r="3"/><circle cx="62" cy="440" r="3"/><circle cx="338" cy="412" r="3"/></g>
+<g opacity="0.4" stroke="#f3e7d2" stroke-width="5" fill="none" stroke-linecap="round">
+<path d="M174 164 c-10 -20 10 -30 0 -50 c-8 -16 4 -24 0 -36"/>
+<path d="M200 154 c-10 -22 10 -32 0 -54 c-8 -18 4 -26 0 -38"/>
+<path d="M226 164 c-10 -20 10 -30 0 -50 c-8 -16 4 -24 0 -36"/></g>
+<ellipse cx="200" cy="408" rx="82" ry="24" fill="#210100" opacity=".45"/>
+<path d="M152 210 L164 392 H236 L248 210 Z" fill="#f3e7d2" opacity=".13"/>
+<path d="M158 244 L169 388 H231 L242 244 Z" fill="#9e3a2c"/>
+<ellipse cx="200" cy="244" rx="42" ry="10" fill="#e7c0b2" opacity=".85"/>
+<path d="M152 210 L164 392 H236 L248 210 Z" fill="none" stroke="#f3e7d2" stroke-width="4" opacity=".55"/>
+<path d="M163 228 L173 378" stroke="#ffffff" stroke-width="6" opacity=".28" stroke-linecap="round"/><g fill="#c2563f"><ellipse cx="306" cy="350" rx="20" ry="11" transform="rotate(-24 306 350)"/><ellipse cx="318" cy="366" rx="18" ry="10" transform="rotate(18 318 366)"/><circle cx="312" cy="358" r="5" fill="#FECE79"/></g>
+</svg>
