@@ -17,6 +17,8 @@
 
 A React website prototype for a café concept in Landour, Mussoorie. It presents the cafe's menu, preparation and sourcing stories, values, FAQs, and visit information. The project was created for the **AI Foundations and Ethical AI** assignment, which asks students to build a website prototype and critically review AI-generated work.
 
+**Live site:** [Burans Cafe](https://ai-foundation-project.adityahomelab.xyz/)
+
 > **Prototype notice:** The address, phone number, email, opening hours, prices, sourcing details, press quotes, and “since 1994” claim are sample content. Verify them with the cafe owner before publication. The six photographs in the scroll story load from Unsplash and should be replaced with owner-approved images for a real launch.
 
 ## Project brief
