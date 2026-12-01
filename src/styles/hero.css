@@ -331,3 +331,161 @@
     display: none;
   }
 }
+
+/* --- Burans Cafe hero layout (the current Hero.jsx markup) --- */
+.hero {
+  min-height: min(900px, 100svh);
+  min-height: max(760px, 100svh);
+  padding: clamp(112px, 15vh, 160px) 0 88px;
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  background: var(--ink);
+}
+.hero-sky {
+  position: absolute;
+  inset: 0;
+  z-index: -5;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 72% 12%, rgba(230,163,65,.13), transparent 34%),
+    radial-gradient(ellipse at 16% 65%, rgba(177,74,54,.12), transparent 44%),
+    linear-gradient(180deg, #1c0f0b 0%, #210f0b 58%, #160b08 100%);
+}
+.hero-sun {
+  position: absolute;
+  z-index: -4;
+  width: clamp(42px, 6vw, 78px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  top: 20%;
+  right: 17%;
+  background: radial-gradient(circle, #e6a341 0 20%, rgba(230,163,65,.18) 22% 52%, transparent 70%);
+  filter: blur(.3px);
+  opacity: .78;
+  pointer-events: none;
+}
+.hero-ridges {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  overflow: hidden;
+  pointer-events: none;
+}
+.ridge-layer {
+  position: absolute;
+  inset: auto 0 0;
+  width: 100%;
+  height: min(64%, 540px);
+  overflow: visible;
+  transform-origin: center bottom;
+  will-change: transform;
+}
+.hero-petals {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.hero-glow {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(32vw 32vw at var(--mx, 50%) var(--my, 30%), rgba(230,163,65,.10), transparent 72%);
+}
+.hero-deva {
+  position: absolute;
+  top: 20%;
+  left: max(18px, 3vw);
+  z-index: 0;
+  color: var(--butter);
+  opacity: .16;
+  font-family: var(--ff-deva);
+  font-size: clamp(2rem, 4vw, 4rem);
+  pointer-events: none;
+}
+.hero-body {
+  position: relative;
+  z-index: 1;
+  width: min(100% - 2 * var(--gut), 1440px);
+  margin-inline: auto;
+}
+.hero-eyebrow {
+  position: relative;
+  z-index: 1;
+}
+.hero h1 {
+  max-width: 12.5ch;
+  margin: 0;
+  font-size: clamp(3rem, 7vw, 7rem);
+  line-height: .91;
+  letter-spacing: -.055em;
+  overflow-wrap: normal;
+  text-wrap: balance;
+}
+.hero h1 .ln {
+  display: block;
+  overflow: hidden;
+  padding-block: .025em .07em;
+}
+.hero h1 .ln > span {
+  display: inline-block;
+  animation: hero-line-in .95s cubic-bezier(.2,.7,.2,1) both;
+}
+.hero h1 .ln:nth-child(2) > span { animation-delay: .12s; }
+.hero h1 .ln:nth-child(3) > span { animation-delay: .24s; }
+@keyframes hero-line-in {
+  from { opacity: 0; transform: translateY(105%); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.hero-lower {
+  display: grid;
+  grid-template-columns: minmax(0, 520px) minmax(0, 1fr);
+  align-items: end;
+  gap: clamp(28px, 7vw, 110px);
+  margin-top: clamp(20px, 3vh, 34px);
+}
+.hero-sub {
+  padding-top: 0;
+  max-width: 48ch;
+}
+.hero-cta { padding-top: 22px; }
+.hero-foot { position: relative; z-index: 1; }
+.hero-ribbon {
+  position: absolute;
+  z-index: 2;
+  left: -2%;
+  right: -2%;
+  bottom: 0;
+  overflow: hidden;
+  padding: 9px 0;
+  border-top: 1px solid rgba(230,163,65,.3);
+  border-bottom: 1px solid rgba(230,163,65,.3);
+  background: rgba(28,15,11,.72);
+  color: var(--oat-dim);
+  font: 10px/1.4 var(--ff-mono);
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.ribbon-track { display: flex; width: max-content; animation: ribbon-drift 38s linear infinite; }
+.ribbon-track > span { display: flex; flex-shrink: 0; }
+.ribbon-track i { color: var(--marigold); font-style: normal; padding-inline: 10px; }
+@keyframes ribbon-drift { to { transform: translateX(-50%); } }
+@media (max-width: 760px) {
+  .hero { min-height: 100svh; padding-top: 124px; padding-bottom: 76px; }
+  .hero h1 { font-size: clamp(3rem, 13vw, 6rem); max-width: 11ch; }
+  .hero-lower { grid-template-columns: 1fr; gap: 8px; }
+  .hero-sub { max-width: 42ch; }
+  .hero-foot { margin-top: 36px; }
+  .hero-facts { font-size: .58rem; gap: 9px 15px; }
+  .ridge-layer { height: 48%; }
+  .hero-deva { top: 13%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero h1 .ln > span, .ribbon-track { animation: none; }
+}

@@ -8,6 +8,7 @@ import './styles/base.css'
 import './styles/art.css'
 import './styles/chrome.css'
 import './styles/sections.css'
+import './styles/scroll-story.css'
 
 createRoot(document.getElementById('root')).render(
   <React.StrictMode>

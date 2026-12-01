@@ -24,25 +24,25 @@
   --garnet: #8c0902;
 
   /* --- grounds: bistre, lifted with brown --- */
-  --ink: #1c0f0b;
-  --ink-2: #2a1913;
-  --bark: #3a251c;
-  --bark-2: #4c3325;
-  --line: #402a20;
-  --line-2: #56392a;
+  --ink: #1b100d;
+  --ink-2: #302019;
+  --bark: #463025;
+  --bark-2: #5a4030;
+  --line: #4b3529;
+  --line-2: #6a4b37;
 
   /* --- beige + brown tones --- */
-  --beige: #f3e7d2;
-  --beige-2: #e4d3b6;
-  --sand: #c9b493;
-  --taupe: #a89070;
+  --beige: #f5ead8;
+  --beige-2: #e9d8bb;
+  --sand: #d2bd9b;
+  --taupe: #b7a080;
   --umber: #7d6449;
 
   /* --- type --- */
-  --cream: #f5ead7;
-  --oat: #ddc9a8;
-  --oat-dim: #b9a17e;
-  --oat-faint: #8d775c;
+  --cream: #f7eddd;
+  --oat: #e5d3b6;
+  --oat-dim: #c7b08e;
+  --oat-faint: #a18a6d;
 
   /* --- accent roles --- */
   --accent: var(--goldfinch);
@@ -95,9 +95,9 @@
   --rose: var(--bloom);
   --clay: var(--indian-red);
   --coffee: #6b4526;
-  --raw: #9cb377; /* herb green — today dot, veg marks */
-  --pista: #9cb377;
-  --teal: #a07b2f; /* re-pointed warm: no cool notes in this palette */
-  --teal-lo: #7d6449;
+  --raw: #a6b58a; /* muted hill sage — herb and freshness accent */
+  --pista: #a6b58a;
+  --teal: #a6b58a; /* muted sage green, balanced against the warm palette */
+  --teal-lo: #7f8c68;
   --indigo: var(--bark-2);
 }

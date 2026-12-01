@@ -5,7 +5,7 @@ import '../styles/loader.css'
 
 const WORDS = ['Grinding', 'Packing the filter', 'Drawing decoction', 'Boiling milk', 'Pulling']
 const CHARS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'
-const FINAL = 'KAAPI KADAI'
+const FINAL = 'BURANS CAFE'
 
 /** Runs a good four seconds — long enough to actually watch. */
 const DURATION = 4200

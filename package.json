@@ -1,9 +1,9 @@
 {
-  "name": "kaapi-kadai",
+  "name": "burans-cafe",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Kaapi Kadai — an Indian filter-coffee house in Mylapore, Chennai.",
+  "description": "Burans Cafe — chai, buransh and pahadi plates in Mussoorie.",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

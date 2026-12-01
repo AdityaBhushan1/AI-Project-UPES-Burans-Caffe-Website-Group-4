@@ -8,6 +8,7 @@ import SectionTransition from './components/SectionTransition'
 import Hero from './components/Hero'
 import Marquee, { QuoteMarquee } from './components/Marquee'
 import MenuBoard from './components/MenuBoard'
+import ScrollStory from './components/ScrollStory'
 import Method from './components/Method'
 import Estates from './components/Estates'
 import Ethos from './components/Ethos'
@@ -88,6 +89,7 @@ export default function App() {
       <main id="main">
         <Hero />
         <Marquee items={TICKER} variant="teal" speed={38} />
+        <ScrollStory />
         <MenuBoard />
         <Method />
         <Estates />
